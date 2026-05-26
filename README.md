@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 Sobre mim:
 Meu nome é Kayk, sou um estudante da Etec Vasco Antônio Venchiarutti. <br>Estou atualmente cursando o 1º ano do curso Informática para internet
 
 
